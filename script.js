@@ -17,7 +17,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
     }
   });
 });
-
+  
 // Utility functions for section management
 function hideAuthSections() {
     document.getElementById('signup-section').classList.add('hidden');
