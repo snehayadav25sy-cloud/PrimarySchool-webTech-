@@ -14,7 +14,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
             top: targetSection.offsetTop - 60, // adjust for header height
             behavior: 'smooth'
         });
-    }
+    }  
   });
 });
   
